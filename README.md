@@ -42,6 +42,9 @@ The first linked LP64 Mach-O boots the era logic with 8/8 receipts.
 
 ## The approach (as measured)
 
+New terminology? See the [newcomer glossary](docs/newcomer-glossary.md) for the ILP32/LP64
+targets, waivers, header pins, FORMAT-KEEP, verbatim slices, and fail-loud guards.
+
 1. **Two ABIs, honestly separated.** `arm64_32` (ILP32) reproduces the era data model as
    a *parse-probe target only* — it cannot link on macOS. The runtime is LP64, where
    every layout assert must be *earned*: a fail-closed per-type waiver machine
